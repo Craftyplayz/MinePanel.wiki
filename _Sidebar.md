@@ -10,6 +10,7 @@
 - [Rule conditions](Rule-Conditions)
 - [Rule actions](Rule-Actions)
 - [Templates and rule sets](Rule-Sets)
+- [Ready-made rule sets](Ready-Made-Rule-Sets)
 
 **More**
 - [Integrations](Integrations)
