@@ -24,7 +24,7 @@ The dashboard updates live. Nothing you do on it can change your game: it only r
 | [Rule actions](Rule-Actions) | Every action a rule can take |
 | [Templates and rule sets](Rule-Sets) | Ready-made rules, sharing rules, importing and exporting whole setups |
 | [Ready-made rule sets](Ready-Made-Rule-Sets) | Every rule set file you can download and import: farms, AFK, advancement hunting, trading and more |
-| [Integrations](Integrations) | JourneyMap web map and Litematica build progress |
+| [Integrations](Integrations) | JourneyMap web map, Litematica build progress, Curios slots and Sophisticated Backpacks |
 | [Files and privacy](Files-and-Privacy) | What MinePanel saves, where, and what leaves your PC |
 | [Troubleshooting](Troubleshooting) | Common problems and questions |
 
@@ -47,6 +47,18 @@ The dashboard updates live. Nothing you do on it can change your game: it only r
 MinePanel works on its own. Two panels need another mod:
 
 - **JourneyMap** with its **Webmap** addon, for the [map panel](Integrations#journeymap).
-- **Litematica** (with MaLiLib), for the [Build progress panel](Integrations#litematica-build-progress).
+- **Litematica** (with MaLiLib), or **Forgematica** (with MaFgLib) on NeoForge, for the [Build progress panel](Integrations#litematica-build-progress).
 
-Both panels are off until you turn them on.
+Both panels are off until you turn them on. On NeoForge, **Sophisticated Backpacks** adds [backpack contents](Integrations#sophisticated-backpacks) to item windows and fills the [Personal backpack](Panels#personal-backpack) and [Backpacks](Panels#backpacks) panels, and **Curios** adds your [extra slots](Integrations#curios) to the Inventory panel.
+
+## Minecraft versions
+
+MinePanel comes in three versions: **Fabric 26.1.2**, **Fabric 1.21.1** and **NeoForge 1.21.1**. Use the one that matches your game and mod loader. All three have the same panels, settings and rules, except the two backpack panels (see below). Items, armor, effects and entities from other mods show with the textures your game uses, including your resource packs. On 1.21.1 (Fabric and NeoForge), a few things differ because the game itself is older:
+
+| What | On 1.21.1 |
+|---|---|
+| [Using an item](Rule-Conditions) condition | **Using a spear** and **bundle** never match: there are no spears yet, and bundles can't be used yet |
+| [Build progress](Integrations#litematica-build-progress) panel | Needs Litematica 0.19.61 and MaLiLib 0.21.10 or newer (on NeoForge: Forgematica and MaFgLib 0.4.3 or newer). These have no option for ignoring crop age, so a crop at the wrong age counts as wrong |
+| Backpacks | Only on NeoForge: [Sophisticated Backpacks](Integrations#sophisticated-backpacks) contents show in item windows. The [Personal backpack](Panels#personal-backpack) and [Backpacks](Panels#backpacks) panels exist only on 1.21.1; on 26.1.2 they aren't in the **Tiles** list |
+
+The 1.21.1 versions haven't been tested in game yet.
